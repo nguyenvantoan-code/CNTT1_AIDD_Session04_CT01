@@ -2,8 +2,8 @@
 
 (Xem `../VI_DU_NHAT_KY.md` để biết mức chi tiết mong đợi.)
 
-- Họ tên: ...
-- Lớp: ...
+- Họ tên: Nguyễn Văn Toàn
+- Lớp: CNTT1
 - Chế độ đã dùng trong Antigravity (Fast hay Planning): Fast
 - Cài đặt hỏi trước đã bật: Có (xin duyệt lệnh terminal và thay đổi tệp)
 - Ngày làm: 21/12/2026
